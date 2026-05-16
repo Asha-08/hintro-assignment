@@ -39,9 +39,9 @@ src/
 ## 🛠️ Local Installation
 
 1. Repository Acuisition
- git clone [https://github.com/Asha-08/hintro-assignment.git ]
- 
- cd [hintro-assignment ]
+ git clone https://github.com/Asha-08/hintro-assignment.git 
+
+ cd hintro-assignment 
 
 2. installtion
 npm install
