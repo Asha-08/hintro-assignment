@@ -3,7 +3,7 @@
 A high-fidelity, highly responsive, pixel-perfect Mock Dashboard for **Hintro**. This system handles real-time transitions between multiple user states (`u1` for empty view, `u2` for active dynamic randomized data views) utilizing clean state management and persistent LocalStorage setups.
 
 ## 🔗 Live Deliverables
-* **Deployment URL:** [ ]
+* **Deployment URL:**  https://hintro-dashboard-assignment.netlify.app/ 
 
 
 ---
@@ -39,8 +39,9 @@ src/
 ## 🛠️ Local Installation
 
 1. Repository Acuisition
- git clone [ ]
- cd [ ]
+ git clone [https://github.com/Asha-08/hintro-assignment.git ]
+ 
+ cd [hintro-assignment ]
 
 2. installtion
 npm install
